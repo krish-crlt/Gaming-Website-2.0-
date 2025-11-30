@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RCAEC Esports Arena | Gaming Event</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== BACKGROUND VIDEO ========== -->
+  <div class="video-background">
+    <video autoplay muted loop id="backgroundVideo">
+      <source src="14813134_1920_1080_30fps.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+    <div class="video-overlay"></div>
+  </div>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div class="logo-badge">
+          <span>RC</span>
+        </div>
+        <div class="brand">RCAEC <span>Arena</span></div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#games" class="nav-link">Games</a>
+        <a href="#schedule" class="nav-link">Schedule</a>
+        <a href="#venue" class="nav-link">Venue</a>
+        <a href="#rules" class="nav-link">Rules</a>
+        <a href="#register" class="nav-link">Register</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </div>
+
+      <div class="nav-right">
+        <span class="nav-badge">Status: <span>Registratration Open</span></span>
+        <button class="btn nav-cta" onclick="scrollToSection('register')">
+          Join Now
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="visible">
+    <div class="hero">
+      <div class="hero-left">
+        <div class="tag">
+          <span class="tag-dot"></span>
+          Official Online Esports Tournament
+        </div>
+        <h1>
+          RCAEC <span>Gaming Event</span> 2026
+        </h1>
+        <p class="section-subtitle">
+          Battle it out across four legendary titles:
+          <span class="accent">Free Fire</span>,
+          <span class="accent">BGMI</span>,
+          <span class="accent">Clash of Clans</span>, and
+          <span class="accent">Call of Duty</span>. Play solo, duo, or with your squad
+          and compete for glory, ranks, and prizes.
+        </p>
+
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <strong>Date</strong>
+            15–17 February 2026
+          </div>
+          <div class="hero-meta-item">
+            <strong>Format</strong>
+            Online | Custom Rooms | Live Scoreboard
+          </div>
+          <div class="hero-meta-item">
+            <strong>Prize Pool</strong>
+            ₹25,000 + Goodies
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn" onclick="scrollToSection('register')">
+            Register Your Squad
+          </button>
+          <button class="ghost-btn" onclick="scrollToSection('games')">
+            View All Games ↓
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="countdown-container">
+            <h3>Event Starts In</h3>
+            <div class="countdown" id="countdown">
+              <div class="countdown-item">
+                <span id="days">00</span>
+                <span>Days</span>
+              </div>
+              <div class="countdown-item">
+                <span id="hours">00</span>
+                <span>Hours</span>
+              </div>
+              <div class="countdown-item">
+                <span id="minutes">00</span>
+                <span>Minutes</span>
+              </div>
+              <div class="countdown-item">
+                <span id="seconds">00</span>
+                <span>Seconds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GAMES SECTION ========== -->
+  <section id="games">
+    <h2 class="section-title">Featured <span class="accent">Games</span></h2>
+    <p class="section-subtitle">
+      Each title has its own rules, formats, and prize distribution to keep the
+      competition fair and exciting. Read the full details before you register.
+    </p>
+
+    <div class="games-grid">
+      <!-- FREE FIRE -->
+      <article class="game-card">
+        <div class="game-card-header">
+          <h3>Free Fire</h3>
+          <span class="badge-pill">Battle Royale</span>
+        </div>
+        <p class="game-short">
+          Fast-paced, close-range Battle Royale with intense squad fights.
+        </p>
+
+        <ul class="game-info">
+          <li><strong>Mode:</strong> Squad (4 players)</li>
+          <li><strong>Platform:</strong> Mobile (Android / iOS)</li>
+          <li><strong>Maps:</strong> Bermuda, Purgatory, Kalahari</li>
+          <li><strong>Entry Fee:</strong> ₹100 per squad</li>
+          <li><strong>Prize Pool (Free Fire):</strong> ₹7,000</li>
+        </ul>
+
+        <button class="details-btn" data-target="ff-details">
+          View Full Details
+        </button>
+
+        <div class="game-details" id="ff-details">
+          <h4>Format</h4>
+          <ul>
+            <li>Phase 1: 4 lobby qualifiers, top 5 from each qualify.</li>
+            <li>Phase 2: Semi-finals (2 lobbies), top 6 from each qualify.</li>
+            <li>Grand Finals: 6 custom matches, points-based ranking.</li>
+          </ul>
+
+          <h4>Scoring</h4>
+          <ul>
+            <li>Booyah: 15 pts</li>
+            <li>Per kill: 1 pt</li>
+            <li>2nd place: 12 pts | 3rd: 10 pts | 4th: 8 pts | 5th: 6 pts</li>
+          </ul>
+
+          <h4>Basic Rules</h4>
+          <ul>
+            <li>No emulator, hacks, macros, or third-party tools.</li>
+            <li>All players must join the custom room within 5 minutes.</li>
+            <li>Team name & IGN must match the registration form.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- BGMI -->
+      <article class="game-card">
+        <div class="game-card-header">
+          <h3>BGMI</h3>
+          <span class="badge-pill">Tactical BR</span>
+        </div>
+        <p class="game-short">
+          Classic and competitive BGMI custom rooms focusing on team strategy.
+        </p>
+
+        <ul class="game-info">
+          <li><strong>Mode:</strong> Squad (4 players)</li>
+          <li><strong>Platform:</strong> Mobile (Android / iOS)</li>
+          <li><strong>Maps:</strong> Erangel, Miramar, Sanhok</li>
+          <li><strong>Entry Fee:</strong> ₹150 per squad</li>
+          <li><strong>Prize Pool (BGMI):</strong> ₹8,000</li>
+        </ul>
+
+        <button class="details-btn" data-target="bgmi-details">
+          View Full Details
+        </button>
+
+        <div class="game-details" id="bgmi-details">
+          <h4>Format</h4>
+          <ul>
+            <li>Qualifiers: 5 custom matches, total points decide top 16.</li>
+            <li>Finals: 6 custom matches, standings based on total points.</li>
+          </ul>
+
+          <h4>Scoring</h4>
+          <ul>
+            <li>1st: 15 pts | 2nd: 12 pts | 3rd: 10 pts</li>
+            <li>Per finish: 1 pt</li>
+            <li>Minimum 2 players required per team to start a match.</li>
+          </ul>
+
+          <h4>Basic Rules</h4>
+          <ul>
+            <li>Only mobile devices allowed, no emulators.</li>
+            <li>No use of GFX tools or unfair tweaks.</li>
+            <li>Teaming with other squads is strictly prohibited.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CLASH OF CLANS -->
+      <article class="game-card">
+        <div class="game-card-header">
+          <h3>Clash of Clans</h3>
+          <span class="badge-pill">Strategy</span>
+        </div>
+        <p class="game-short">
+          Clan vs clan war tournament focusing on attack planning and execution.
+        </p>
+
+        <ul class="game-info">
+          <li><strong>Mode:</strong> Clan War (5v5 or 10v10)</li>
+          <li><strong>Town Hall:</strong> TH11–TH16 allowed (balanced brackets)</li>
+          <li><strong>Entry Fee:</strong> ₹100 per clan</li>
+          <li><strong>Prize Pool (CoC):</strong> ₹5,000</li>
+        </ul>
+
+        <button class="details-btn" data-target="coc-details">
+          View Full Details
+        </button>
+
+        <div class="game-details" id="coc-details">
+          <h4>Format</h4>
+          <ul>
+            <li>Group Stage: Round-robin clan wars.</li>
+            <li>Top 4 clans move to semi-finals, then finals.</li>
+          </ul>
+
+          <h4>Scoring</h4>
+          <ul>
+            <li>Win by stars, tie-breaker on total destruction percentage.</li>
+            <li>Each player gets standard war attacks only.</li>
+          </ul>
+
+          <h4>Basic Rules</h4>
+          <ul>
+            <li>No engineered or unfairly rushed bases in higher brackets.</li>
+            <li>War participants must match the registered player tags.</li>
+            <li>Any suspicious multi-account abuse leads to disqualification.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CALL OF DUTY -->
+      <article class="game-card">
+        <div class="game-card-header">
+          <h3>Call of Duty</h3>
+          <span class="badge-pill">MP & BR</span>
+        </div>
+        <p class="game-short">
+          Mix of Multiplayer (5v5) and Battle Royale lobbies for high-intensity fights.
+        </p>
+
+        <ul class="game-info">
+          <li><strong>Mode:</strong> 5v5 MP & BR Squads</li>
+          <li><strong>Platform:</strong> Mobile (Android / iOS)</li>
+          <li><strong>Entry Fee:</strong> ₹150 per squad</li>
+          <li><strong>Prize Pool (COD):</strong> ₹5,000</li>
+        </ul>
+
+        <button class="details-btn" data-target="cod-details">
+          View Full Details
+        </button>
+
+        <div class="game-details" id="cod-details">
+          <h4>Format</h4>
+          <ul>
+            <li>Round 1: 5v5 Multiplayer (best of 3 maps).</li>
+            <li>Round 2: BR custom lobby, points-based ranking.</li>
+          </ul>
+
+          <h4>Scoring</h4>
+          <ul>
+            <li>MP: Win = 1 point, Lose = 0.</li>
+            <li>BR: Placement + kills, similar to BGMI scoring.</li>
+          </ul>
+
+          <h4>Basic Rules</h4>
+          <ul>
+            <li>No controller support or external devices.</li>
+            <li>Default or tournament-approved loadouts only.</li>
+            <li>Any glitch abuse or bug exploitation is not allowed.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== SCHEDULE SECTION ========== -->
+  <section id="schedule">
+    <h2 class="section-title">Event <span class="accent">Schedule</span></h2>
+    <p class="section-subtitle">
+      Matches will be hosted in custom rooms. Schedules and room IDs will be
+      shared in the official WhatsApp / Discord group after registration.
+    </p>
+
+    <div class="schedule-grid">
+      <div class="schedule-card">
+        <h3>Day 1 – Qualifiers</h3>
+        <ul>
+          <li><strong>Free Fire:</strong> 10:00 AM – 1:00 PM</li>
+          <li><strong>BGMI:</strong> 2:00 PM – 5:00 PM</li>
+          <li><strong>C.o.C Group Wars:</strong> 6:00 PM – 9:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="schedule-card">
+        <h3>Day 2 – Semi-Finals</h3>
+        <ul>
+          <li><strong>Free Fire Semis:</strong> 10:00 AM – 12:00 PM</li>
+          <li><strong>BGMI Semis:</strong> 1:00 PM – 4:00 PM</li>
+          <li><strong>COD MP & BR:</strong> 5:00 PM – 9:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="schedule-card">
+        <h3>Day 3 – Grand Finals</h3>
+        <ul>
+          <li><strong>Free Fire Finals:</strong> 10:00 AM – 12:00 PM</li>
+          <li><strong>BGMI Finals:</strong> 1:00 PM – 3:00 PM</li>
+          <li><strong>C.o.C & COD Finals:</strong> 4:00 PM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VENUE SECTION ========== -->
+  <section id="venue">
+    <h2 class="section-title">Event <span class="accent">Venue</span></h2>
+    <p class="section-subtitle">
+      Our official gaming tournament will be held at Asansol Engineering College. Check out the venue details and directions below.
+    </p>
+
+    <div class="venue-container">
+      <div class="venue-info">
+        <div class="venue-card">
+          <h3>Asansol Engineering College</h3>
+          <div class="venue-details">
+            <div class="venue-detail-item">
+              <strong>Address:</strong>
+              <p>Asansol Engineering College, Asansol, West Bengal 713305</p>
+            </div>
+            <div class="venue-detail-item">
+              <strong>Landmark:</strong>
+              <p>Near Jubli Petrol Pump, Asansol</p>
+            </div>
+            <div class="venue-detail-item">
+              <strong>Facilities:</strong>
+              <ul>
+                <li>High-speed fiber internet (100 Mbps)</li>
+                <li>50+ computer terminals with gaming setup</li>
+                <li>Air-conditioned environment</li>
+                <li>Cafeteria available</li>
+                <li>Parking space for 100 vehicles</li>
+                <li>Live streaming setup</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-map">
+          <h3>Location Map</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.448700934853!2d86.9475007!3d23.7157869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f71f717f9ac8f1%3A0xb962c345fbd465a6!2sAsansol%20Engineering%20College%2C%20Ground!5e0!3m2!1sen!2sin!4v1666666666666!5m2!1sen!2sin" width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="map-directions">Directions: Located near Jubli Petrol Pump, Asansol. Easily accessible by bus or auto from Asansol Railway Station.</p>
+        </div>
+      </div>
+
+      <div class="venue-highlights">
+        <h3>Venue Highlights</h3>
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <h4>🏫 Academic Excellence</h4>
+            <p>Prestigious engineering college with modern infrastructure</p>
+          </div>
+          <div class="highlight-card">
+            <h4>📶 Reliable Internet</h4>
+            <p>Dedicated high-speed connection for seamless gaming</p>
+          </div>
+          <div class="highlight-card">
+            <h4>📺 Live Streaming</h4>
+            <p>Professional broadcasting equipment for audience engagement</p>
+          </div>
+          <div class="highlight-card">
+            <h4>🍽️ Cafeteria</h4>
+            <p>On-site cafeteria with refreshments for all participants</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RULES SECTION ========== -->
+  <section id="rules">
+    <h2 class="section-title">General <span class="accent">Rules</span></h2>
+    <p class="section-subtitle">
+      These rules apply to every game and every participant in the tournament.
+      Make sure your team agrees to all rules before registration.
+    </p>
+
+    <div class="rules-grid">
+      <div class="rules-card">
+        <h3>Fair Play</h3>
+        <ul>
+          <li>Strictly no hacks, scripts, emulators (where not allowed), or macros.</li>
+          <li>Teaming, stream sniping, and ghosting are not allowed.</li>
+          <li>Organizers have full authority to disqualify suspicious players.</li>
+        </ul>
+      </div>
+
+      <div class="rules-card">
+        <h3>Technical</h3>
+        <ul>
+          <li>Use a stable internet connection and keep your device charged.</li>
+          <li>Match restarts only in case of server issues, not personal issues.</li>
+          <li>Screenshots or recordings may be asked for verification.</li>
+        </ul>
+      </div>
+
+      <div class="rules-card">
+        <h3>Communication</h3>
+        <ul>
+          <li>Join the official WhatsApp / Discord server after registration.</li>
+          <li>Room IDs, passwords and timing updates will be shared there.</li>
+          <li>Respect all players and staff. Toxicity & abuse are not allowed.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REGISTRATION SECTION ========== -->
+  <section id="register">
+    <h2 class="section-title">Register <span class="accent">Now</span></h2>
+    <p class="section-subtitle">
+      Fill in your squad details correctly. We will contact you on WhatsApp or
+      email with payment details, confirmation, and lobby information.
+    </p>
+
+    <div class="register-grid">
+      <form class="register-form">
+        <div class="form-row">
+          <label for="teamName">Team / Clan Name</label>
+          <input type="text" id="teamName" placeholder="Enter your team or clan name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="gameSelect">Select Game</label>
+          <select id="gameSelect" required>
+            <option value="">Choose a game</option>
+            <option value="Free Fire">Free Fire</option>
+            <option value="BGMI">BGMI</option>
+            <option value="Clash of Clans">Clash of Clans</option>
+            <option value="Call of Duty">Call of Duty</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="leaderName">Team Leader Name</label>
+          <input type="text" id="leaderName" placeholder="Leader full name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="whatsapp">WhatsApp Number</label>
+          <input type="tel" id="whatsapp" placeholder="10-digit WhatsApp number" required />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Email for match details" />
+        </div>
+
+        <div class="form-row">
+          <label for="playerIds">Player IDs / With Full Name</label>
+          <textarea
+            id="playerIds"
+            rows="4"
+            placeholder="Enter all player IDs and in-game names separated by commas"
+          ></textarea>
+        </div>
+
+        <div class="form-row payment-info">
+          <h4>Payment Information</h4>
+          <p class="payment-notice">
+            <strong>Important:</strong> After submitting this form, you must complete payment within 24 hours.
+            Entry fees vary by game:
+          </p>
+          <ul class="entry-fees">
+            <li>Free Fire: ₹100 per squad</li>
+            <li>BGMI: ₹150 per squad</li>
+            <li>Clash of Clans: ₹100 per clan</li>
+            <li>Call of Duty: ₹150 per squad</li>
+          </ul>
+          <p class="payment-instructions">
+            Payment details will be provided after submission. Check the Payment Methods section for options.
+          </p>
+        </div>
+
+        <div class="form-row">
+          <label for="paymentMethod">Payment Method *</label>
+          <select id="paymentMethod" required>
+            <option value="">Select payment method</option>
+            <option value="gpay">Google Pay / PhonePe</option>
+            <option value="paytm">Paytm</option>
+            <option value="bank">Bank Transfer</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="transactionId">Transaction ID *</label>
+          <input type="text" id="transactionId" placeholder="Enter transaction ID or UPI reference" required />
+        </div>
+
+        <button type="submit" class="btn">
+          Submit Registration
+        </button>
+
+        <p class="form-note">
+          After submitting, you will receive a message with payment instructions,
+          group link, and schedule updates.
+        </p>
+      </form>
+
+      <div class="register-info">
+        <div class="info-card">
+          <h3>Entry Fees & Prize Split</h3>
+          <ul>
+            <li>Free Fire: ₹100 / squad | Prize: 1st ₹4,000 | 2nd ₹2,000 | 3rd ₹1,000</li>
+            <li>BGMI: ₹150 / squad | Prize: 1st ₹5,000 | 2nd ₹2,000 | 3rd ₹1,000</li>
+            <li>Clash of Clans: ₹100 / clan | Prize: 1st ₹3,000 | 2nd ₹1,500 | 3rd ₹500</li>
+            <li>Call of Duty: ₹150 / squad | Prize: 1st ₹3,000 | 2nd ₹1,500 | 3rd ₹500</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Contact Organizers</h3>
+          <p>For any queries, contact:</p>
+          <ul>
+            <li><strong>WhatsApp:</strong> +91-8509554644</li>
+            <li><strong>Email:</strong>rcaecofficial@gmail.com</li>
+            <li><strong>Discord:</strong> Ultimate Arena Official Server</li>
+          </ul>
+        </div>
+
+        <div class="info-card payment-section">
+          <h3>Payment Methods</h3>
+          <p>Pay your entry fee using any of the following methods:</p>
+          
+          <div class="payment-options">
+            <div class="payment-method">
+              <h4>Google Pay / PhonePe</h4>
+              <div class="qr-container">
+                <img src="WhatsApp Image 2025-11-30 at 08.37.45_e79dc4f1.jpg" alt="GPay QR Code" class="qr-code">
+                <p class="upi-id">UPI ID: 8509554644@axis</p>
+              </div>
+              <p class="amount-info">Scan QR or pay directly to UPI ID</p>
+            </div>
+            
+            <div class="payment-method">
+              <h4>Paytm</h4>
+              <div class="qr-container">
+                <img src="WhatsApp Image 2025-11-30 at 08.37.45_e79dc4f1.jpg" alt="Paytm QR Code" class="qr-code">
+                <p class="upi-id">Mobile: 8509554644</p>
+              </div>
+              <p class="amount-info">Scan QR or send to mobile number</p>
+            </div>
+            
+            <div class="payment-method">
+              <h4>Bank Transfer</h4>
+              <div class="bank-details">
+                <p><strong>Account Name:</strong> Ultimate Arena Esports</p>
+                <p><strong>Bank:</strong> State Bank of India</p>
+                <p><strong>Account No:</strong> 123456789012</p>
+                <p><strong>IFSC:</strong> SBIN0123456</p>
+              </div>
+              <p class="amount-info">Include your team name and game in remarks</p>
+            </div>
+          </div>
+          
+          <div class="payment-instructions">
+            <h4>Payment Instructions</h4>
+            <ol>
+              <li>Select your preferred payment method above</li>
+              <li>Pay the exact entry fee for your selected game</li>
+              <li>Screenshot the transaction confirmation</li>
+              <li>Send the screenshot to our WhatsApp: +91-99999-00000</li>
+              <li>Include your Team Name and Game in the message</li>
+            </ol>
+          </div>
+          
+          <div class="payment-note">
+            <p><strong>Important:</strong> Payments must be completed within 24 hours of registration. Failure to pay will result in cancellation of your registration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section id="faq">
+    <h2 class="section-title">Frequently <span class="accent">Asked</span> Questions</h2>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h3>Can I register for multiple games?</h3>
+        <p>
+          Yes, you can register the same or different squads for multiple titles.
+          Make sure each registration form is filled correctly.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How will I know my match timing?</h3>
+        <p>
+          After payment confirmation, you will be added to the official group where
+          we share all timings, room IDs, and live updates.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is live streaming available?</h3>
+        <p>
+          Selected matches and grand finals will be streamed on YouTube / Facebook
+          Gaming with casters, if possible.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What if I face technical issues during a match?</h3>
+        <p>
+          Personal device or internet issues are not grounds for a rematch.
+          Only server-wide issues will be considered for restarts.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <p>© 2026 RCAEC Esports Arena. All rights reserved.</p>
+    <p>Designed for Free Fire, BGMI, Clash of Clans & Call of Duty communities.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
